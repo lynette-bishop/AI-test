@@ -1,0 +1,6 @@
+{
+  "name": "gemini-cli-codespace",
+  "build": {
+    "dockerfile": "Dockerfile"
+  }
+}
